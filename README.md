@@ -185,6 +185,16 @@ The `example-app/` folder is linked via `file:..` and demonstrates saving photos
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-file-picker`](https://github.com/Cap-go/capacitor-file-picker) ([docs](https://capgo.app/docs/plugins/file-picker/)) — Saving photos, videos, and GIFs to the native Camera Roll / Android Gallery (Scoped Storage) and creating albums. Write-side counterpart to `capacitor-file-picker` and `capacitor-photo-library`.
+- [`@capgo/capacitor-photo-library`](https://github.com/Cap-go/capacitor-photo-library) ([docs](https://capgo.app/docs/plugins/photo-library/)) — Read/browse albums and photos with `capacitor-photo-library`; save photos, videos, and GIFs back to Camera Roll / Gallery with `capacitor-media-saver`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`savePhoto(...)`](#savephoto)
