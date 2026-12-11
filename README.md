@@ -183,8 +183,6 @@ console.log(savedPhoto.uri, savedVideo.uri, savedGif.uri, albums);
 
 The `example-app/` folder is linked via `file:..` and demonstrates saving photos, saving GIFs, checking/requesting permissions, and listing/creating albums.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -194,6 +192,8 @@ The `example-app/` folder is linked via `file:..` and demonstrates saving photos
 - [`@capgo/capacitor-photo-library`](https://github.com/Cap-go/capacitor-photo-library) ([docs](https://capgo.app/docs/plugins/photo-library/)) — Read/browse albums and photos with `capacitor-photo-library`; save photos, videos, and GIFs back to Camera Roll / Gallery with `capacitor-media-saver`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
