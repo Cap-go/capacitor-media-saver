@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-media-saver</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-media-saver</h1>
+      <p class="lead">Save photos, videos, and animated GIFs to the native Camera Roll and Gallery.</p>
+
+      <label for="album-name">Album name</label>
+      <input id="album-name" type="text" value="Capgo Demo" />
+
+      <div class="actions">
+        <button id="check-permissions">Check permissions</button>
+        <button id="request-permissions">Request permissions</button>
+        <button id="save-photo">Save sample photo</button>
+        <button id="save-gif">Save sample GIF</button>
+        <button id="create-album">Create album</button>
+        <button id="get-albums">Get albums</button>
+        <button id="get-version">Get plugin version</button>
+      </div>
+
+      <pre id="plugin-output">Press a button to run an action.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
