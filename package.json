@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-media-saver",
-  "version": "9.0.1",
+  "version": "9.0.2",
   "description": "Capacitor plugin for saving photos, videos, and GIFs to the native Camera Roll and Gallery with Android Scoped Storage and iOS Photos support.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
